@@ -6,7 +6,7 @@ for i in range(0,n):
         if j<count:
             print("  ", end = "")
         else:
-            print("* ", end = "")
+            print("  * ", end = "")
 
     print("\n")
     count = count - 1
